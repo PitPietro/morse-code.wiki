@@ -1,10 +1,14 @@
 # Morse code
 Morse code implemented in Java and Kotlin whit additional demos about the library used in the project.
 
+***
+
 ## What is Morse code
 
 The Morse code translate all the 26 alphabet letters and numbers from 0 to 9 into dots and lines
 are then received in the form of two different sounds: the dot's sound is shorter then the line once.
+
+***
 
 ## Project working
 
@@ -35,6 +39,8 @@ string is a *line* or a *dot*, then play the right audio file. The audio files a
 using <code>ClipAudioPlayer</code> class. It uses the <code>javax.sound.sampled.*</code> library as explained in
 [Used library](#used-library) session.
 
+***
+
 ### GUI whit MVC
 After getting a lot of suggestion from the Reddit community, the project has been provided whit a Graphic User Interface
 that implements the <i>ModelViewController</i> pattern. The list below show its structure:<br>
@@ -60,6 +66,7 @@ The *Open source!* button points to this **GitHub** repository by calling the <c
 the controller. The *Play morse* button calls the <code>playMorse()</code> method, which calls the *static* method
 <code>playSound(String soundPath)</code> from <code>SoundModel</code>.
 
+***
 
 ## Used library
 The Oracle documentation is divided into different javadocs depending on the **SE** (Standard Edition) or the **JDK** (Java Development Kit) version.
