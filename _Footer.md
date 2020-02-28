@@ -1,1 +1,1 @@
-This project is under [MIT license](https://github.com/PitPietro/morse-code/blob/master/LICENSE)<br>for any information, you can send me an <a href = "mailto: abc@example.com">email</a>
+This project is under [MIT license](https://github.com/PitPietro/morse-code/blob/master/LICENSE)<br>You can send me an <a href = "mailto: pit.pietro@protonmail.com">email</a> or write a private message on Reddit <a href = "https://www.reddit.com/user/pit_pietro/">pit_pietro</a>
