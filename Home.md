@@ -94,3 +94,17 @@ more complicated object, such as a query to a database or to a search engine.
 ## Discussion about this project
 I shared this project in Reddit: [I just released on GitHub one of my first project ... !](https://www.reddit.com/r/java/comments/f55gj2/i_just_released_on_github_one_of_my_first_project/).
 <br> The comments are very interesting, you may found a lot of inspiration.
+
+## Prerequisites
+I suggest you to install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) before clone this repository.
+
+## Installing
+To install this project just type in the terminal.<br>
+<code>git clone https://github.com/PitPietro/morse-code.git</code>
+
+## Versioning
+For the versions available, see the [tags on this repository](https://github.com/PitPietro/morse-code/tags). 
+
+## Author
+**Pietro Poluzzi** - [PitPietro](https://github.com/PitPietro)
+<br>See also the list of [contributors](https://github.com/PitPietro/morse-code/contributors) who participated in this project.
