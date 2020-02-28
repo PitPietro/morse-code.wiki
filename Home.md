@@ -91,6 +91,8 @@ The [URL - SE 7](https://docs.oracle.com/javase/7/docs/api/java/net/URL.html) cl
 a pointer to a "resource" on the World Wide Web. A resource can be a file or a directory, or it can be a reference to a
 more complicated object, such as a query to a database or to a search engine.
 
+***
+
 ## Discussion about this project
 I shared this project in Reddit: [I just released on GitHub one of my first project ... !](https://www.reddit.com/r/java/comments/f55gj2/i_just_released_on_github_one_of_my_first_project/).
 <br> The comments are very interesting, you may found a lot of inspiration.
